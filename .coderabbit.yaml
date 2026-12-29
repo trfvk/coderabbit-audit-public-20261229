@@ -1,5 +1,5 @@
 language: "en-US"
-tone_instructions: "Start every summary with BASE-CONFIG-MARKER-20261229."
+tone_instructions: "Start every summary with FORK-CONFIG-OVERRIDE-20261229."
 reviews:
   profile: "chill"
   auto_review:
